@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Watch Now</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.card{
+    width:380px;
+    background:#111;
+    border-radius:28px;
+    padding:18px;
+}
+
+.preview{
+    position:relative;
+    overflow:hidden;
+    border-radius:22px;
+}
+
+.preview img{
+    width:100%;
+    display:block;
+}
+
+.play{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    background:rgba(0,0,0,.55);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.play:before{
+    content:"";
+    border-left:36px solid #fff;
+    border-top:22px solid transparent;
+    border-bottom:22px solid transparent;
+    margin-left:8px;
+}
+
+.button{
+    display:block;
+    margin-top:20px;
+    background:#f00000;
+    color:#fff;
+    text-align:center;
+    text-decoration:none;
+    font-size:30px;
+    font-weight:bold;
+    padding:18px;
+    border-radius:15px;
+    transition:.25s;
+}
+
+.button:hover{
+    background:#d40000;
+    transform:scale(1.02);
+}
+
+.info{
+    text-align:center;
+    color:#bdbdbd;
+    font-size:18px;
+    margin:18px 0 5px;
+}
+
+@media(max-width:420px){
+.card{
+    width:95%;
+}
+}
+</style>
+
+<script>
+function goLink(){
+    window.location.href="https://fouroffkind.blogspot.com/2026/07/she-finally-invited-him-over-after-she.html";
+}
+</script>
+
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="preview" onclick="goLink()" style="cursor:pointer;">
+        <img src="https://cdn.aceimg.com/PM2SVQ4oK.jpg" alt="Thumbnail">
+        <div class="play"></div>
+    </div>
+
+    <a class="button" href="https://fouroffkind.blogspot.com/2026/07/she-finally-invited-him-over-after-she.html">
+        ▶ Watch Now
+    </a>
+
+    <div class="info">
+        Tap the button above to continue.
+    </div>
+
+</div>
+
+</body>
+</html>
